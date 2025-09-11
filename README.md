@@ -1,2 +1,2 @@
-# Projects
-Power BI Portfolio Projects
+# Adventure Works Sales Dashboard
+
