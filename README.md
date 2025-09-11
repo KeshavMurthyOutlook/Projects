@@ -1,4 +1,4 @@
-# 📊 Sales Summary – Power BI Report
+# 📊 Adventure Works Sales Summary – Power BI Report
 
 This project is a Power BI Dashboard created to track overall sales performance, profit trends, and product analysis.  
 It provides insights into sales growth, top products, and sales distribution across product lines.
